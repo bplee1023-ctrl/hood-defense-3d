@@ -41,6 +41,27 @@
     <script src="Build/WebGL.loader.js"></script>
     <script>
       var canvas = document.querySelector("#unity-canvas");
+      // Never show an error popup for a refused mouse lock: the browser just says "not yet", the next try works.
+      (function () {
+        var rpl = Element.prototype.requestPointerLock;
+        Element.prototype.requestPointerLock = function (o) {
+          try { var p = rpl.call(this, o); return p && p.catch ? p.catch(function () {}) : p; } catch (e) { return Promise.resolve(); }
+        };
+      })();
+      // Like the desktop game: it runs fullscreen. In fullscreen, Chrome and Edge let the game keep the Esc key (keyboard
+      // lock), so Esc opens and closes menus exactly like desktop and the mouse goes straight back with no click.
+      // Holding Esc for a moment leaves fullscreen.
+      function goFullscreen() {
+        if (document.fullscreenElement || !document.documentElement.requestFullscreen) return;
+        document.documentElement.requestFullscreen({ navigationUI: "hide" }).then(function () {
+          if (navigator.keyboard && navigator.keyboard.lock) navigator.keyboard.lock(["Escape"]).catch(function () {});
+        }).catch(function () {});
+      }
+      window.addEventListener("mousedown", goFullscreen, true);
+      window.addEventListener("keydown", function (e) { if (e.key !== "Escape") goFullscreen(); }, true);
+      document.addEventListener("fullscreenchange", function () {
+        if (document.fullscreenElement && navigator.keyboard && navigator.keyboard.lock) navigator.keyboard.lock(["Escape"]).catch(function () {});
+      });
       // Right click is zoom in the game: never open the browser's menu.
       canvas.addEventListener("contextmenu", function (e) { e.preventDefault(); });
       createUnityInstance(canvas, {
