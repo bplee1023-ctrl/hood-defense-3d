@@ -12,8 +12,6 @@
       #bar { width: min(520px, 70vw); height: 14px; background: #2a2a2a; border-radius: 7px; overflow: hidden; }
       #fill { height: 100%; width: 0; background: #2f7df6; transition: width .2s; }
       #msg { font-size: 16px; font-weight: normal; opacity: .65; }
-      #resume { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; cursor: pointer;
-                 background: rgba(0,0,0,.45); color: #fff; font: bold 30px system-ui, -apple-system, sans-serif; user-select: none; }
       #err { color: #ff7b7b; font-size: 16px; font-weight: normal; max-width: 80vw; text-align: center; white-space: pre-wrap; }
     </style>
   </head>
@@ -26,20 +24,23 @@
       <div id="msg">Loading... (the first visit downloads about 75 MB, after that it's saved)</div>
       <div id="err"></div>
     </div>
-    <!-- A browser only locks the mouse after a click: shown while the game wants it locked and it isn't. -->
-    <div id="resume">Click to continue</div>
+    <script>
+      // Unity plays compressed sounds (the voicelines) through <audio> elements. Browsers keep the pitch when such an element is
+      // sped up or slowed down, so a voice set to 0.94 came out at normal pitch instead of deeper: higher than the desktop game.
+      // Turning that off makes pitch work exactly like desktop.
+      (function () {
+        var A = window.Audio;
+        window.Audio = function (src) {
+          var a = arguments.length ? new A(src) : new A();
+          a.preservesPitch = false; a.mozPreservesPitch = false; a.webkitPreservesPitch = false;
+          return a;
+        };
+        window.Audio.prototype = A.prototype;
+      })();
+    </script>
     <script src="Build/WebGL.loader.js"></script>
     <script>
       var canvas = document.querySelector("#unity-canvas");
-      var resume = document.getElementById("resume");
-      window.hdShowResume = function () {
-        var s = window.hdWeb;
-        resume.style.display = s && s.want && !document.pointerLockElement ? "flex" : "none";
-      };
-      resume.addEventListener("click", function () {
-        canvas.focus();
-        var p = canvas.requestPointerLock();
-        if (p && p.catch) p.catch(function () { /* Chrome refuses for ~1 s right after Esc: the next click works */ });
       });
       // Right click is zoom in the game: never open the browser's menu.
       canvas.addEventListener("contextmenu", function (e) { e.preventDefault(); });
