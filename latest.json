@@ -2,9 +2,19 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.1.1",
+      "date": "2026-12-20",
+      "notes": [
+        "Drip City's crate sign redone: it now lists every legendary",
+        "Fixed an invisible wall that kept players from riding the Sky Swings in Thrill Ride"
+      ]
+    },
+    {
       "version": "0.1.0",
       "date": "2026-12-20",
-      "notes": ["Alpha Game Release"]
+      "notes": [
+        "Alpha Game Release"
+      ]
     }
   ]
 }
