@@ -2,6 +2,21 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.1.2",
+      "date": "2026-12-21",
+      "notes": [
+        "Fixed cee-lo dice sometimes hitting an invisible wall and landing on the floor",
+        "A crate bought but not opened is no longer lost when you leave the hub",
+        "The cellar trapdoor stays open once you've found it",
+        "Esc now closes the closet",
+        "The casino bartender and cashier no longer freeze mid-move after you leave",
+        "Removed invisible bumps round the crate stand, the range tyre and the park fountain",
+        "Your cash and stats on the board now update right after buying a molotov, a scratch-off or chips",
+        "Number keys past the end of a chat no longer end the conversation",
+        "Smaller fixes round the hub (sounds, key hints)"
+      ]
+    },
+    {
       "version": "0.1.1",
       "date": "2026-12-20",
       "notes": [
