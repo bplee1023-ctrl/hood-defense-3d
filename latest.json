@@ -2,6 +2,15 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.2.1",
+      "date": "2026-12-21",
+      "notes": [
+        "Fixed the corner store offering \"Unzip the duffel bag\" from the bag up on its roof",
+        "Fixed the test range board offering guns through the living-room wall",
+        "Nothing in the hub can be used through a floor, ceiling or wall any more"
+      ]
+    },
+    {
       "version": "0.2.0",
       "date": "2026-12-21",
       "notes": [
