@@ -2,6 +2,20 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.2.2",
+      "date": "2026-12-22",
+      "notes": [
+        "The closet mirror is reworked: every Drip City item you own shows in its own rows, items that clash can't be worn together, and a Clear button takes a row off",
+        "Bigger mirror that turns a full 360 and zooms out, with redesigned sliders and a sharper Drip font",
+        "Crop top rebuilt: a bare belly that fits every build, no more tube or disc at the hem",
+        "BBL slider reshaped: round cheeks, and your hoodie drapes over them instead of cutting through",
+        "Boxers and pantyhose now stretch to fit, fairy wings sit on your back, and the bulge is a natural shape",
+        "Crocs come with short striped crew socks instead of blue legs",
+        "Fixed see-through legs, purple legs and wings, a dot on the bandana mask and floating Boat Hair curls",
+        "Every top now has a finished hem at the bottom"
+      ]
+    },
+    {
       "version": "0.2.1",
       "date": "2026-12-21",
       "notes": [
