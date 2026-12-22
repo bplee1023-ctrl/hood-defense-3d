@@ -2,6 +2,20 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.2.4",
+      "date": "2026-12-22",
+      "notes": [
+        "Thrill Ride's coaster track is solid now, and the coaster kills you if it hits you",
+        "Tent roofs, awnings, canopies, umbrellas and scaffolding are solid in every level",
+        "Every basketball hoop has a real rim, a string net and a glass backboard",
+        "Basketballs are easier to score with",
+        "The hub's gas station is bigger with a new layout, and its doorway no longer flickers",
+        "Boat Hair is one low boat that sits on your hair and stays out of the ceiling",
+        "Long level names fit cleanly on the mission screen",
+        "Shop aisle signs no longer float"
+      ]
+    },
+    {
       "version": "0.2.3",
       "date": "2026-12-22",
       "notes": [
