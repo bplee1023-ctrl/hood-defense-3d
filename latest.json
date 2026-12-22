@@ -2,6 +2,24 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.2.0",
+      "date": "2026-12-21",
+      "notes": [
+        "Everything in your house rebuilt in far more detail: the couch, kitchen and fridge, closet and clothes, bookcase, bed, desk, gaming chair, bathroom, speakers and the special ops room",
+        "A proper wooden banister round the stairwell upstairs",
+        "Enemies no longer get stuck at the middle of some maps",
+        "Pickups in the chaos arenas and the carnival are no longer buried in scenery",
+        "Fuel tanks and the plane now block bullets and players where you can see them",
+        "The Blackout dog hint now points the right way",
+        "The cee-lo dealer's cup no longer clips through the table rail",
+        "Big achievement counts no longer spill out of their card",
+        "Buttons now grow evenly from the middle when you hover them",
+        "Fixed the living-room rug sinking into the floor, a floating piggy bank, and the bed you could sink into",
+        "The Galaxy rifle's description now matches its look",
+        "Lots of smaller visual fixes round the hub and shops"
+      ]
+    },
+    {
       "version": "0.1.2",
       "date": "2026-12-21",
       "notes": [
