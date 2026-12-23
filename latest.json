@@ -2,6 +2,23 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.3.0",
+      "date": "2026-12-23",
+      "notes": [
+        "New logo and a title screen: press START GAME and you're in",
+        "The upstairs studio is rebuilt with real gear",
+        "Something is hidden in the secret basement, and somebody would hate for you to find it",
+        "Far better airplanes in every level that has them, multiplayer included",
+        "Real tires with tread and rims on every car, bike, plane and stack",
+        "The rifle reload is redone: the old magazine drops away and a fresh one goes in",
+        "Rocket skins stay locked to the rocket while you reload",
+        "Iced-out skins sparkle cleaner, and the Party Cannon no longer flickers",
+        "The house roof and the shop's rooftop are solid",
+        "Hear My Voice works with Drip City voices",
+        "Fixed the versus arcade screen, the floating Drip City deal sign and the dim Resume button"
+      ]
+    },
+    {
       "version": "0.2.4",
       "date": "2026-12-22",
       "notes": [
