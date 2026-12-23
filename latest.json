@@ -2,6 +2,16 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.3.1",
+      "date": "2026-12-23",
+      "notes": [
+        "New special op: 'Nam. Search a huge, dense jungle for the package, watch for traps and ambushes, and find your way back",
+        "Levels and the hub load faster, up to twice as fast in the biggest levels",
+        "Smoother play with fewer hitches, and less memory used",
+        "The Mac download is much smaller"
+      ]
+    },
+    {
       "version": "0.3.0",
       "date": "2026-12-23",
       "notes": [
