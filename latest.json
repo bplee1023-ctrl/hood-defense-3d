@@ -2,6 +2,15 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.3.2",
+      "date": "2026-12-23",
+      "notes": [
+        "Basketball: a perfect shot goes in again",
+        "Push to talk: letting go of the key cuts your voice off for sure, every time",
+        "The coaster's boarding steps are even, with no gap before the platform"
+      ]
+    },
+    {
       "version": "0.3.1",
       "date": "2026-12-23",
       "notes": [
