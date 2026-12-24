@@ -2,6 +2,15 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.3.3",
+      "date": "2026-12-23",
+      "notes": [
+        "The plaza fountain is rebuilt: you can shoot over the water and past the column, and hop in the basin",
+        "Fences, silos, tractor wheels, porch steps and tower bases are solid: no more walking through them",
+        "Shots no longer stop in the air beside a snowman's head"
+      ]
+    },
+    {
       "version": "0.3.2",
       "date": "2026-12-23",
       "notes": [
