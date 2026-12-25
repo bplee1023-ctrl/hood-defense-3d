@@ -2,6 +2,22 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.3.5",
+      "date": "2026-12-24",
+      "notes": [
+        "Spawn protection ends the moment you attack with anything, knife and bottles too",
+        "Winning on the roller coaster's track no longer gets you run over while you celebrate",
+        "HIMARS warning rings stay on the ground until the rocket lands",
+        "Hold the Block's order bar fits every window shape, and the map no longer slides while the game is paused",
+        "The flashlight key does nothing while paused",
+        "The music slider works on the party speaker, and the voice slider on lines already being said",
+        "On-screen hints and the online shop follow your own key choices",
+        "Survival: milestone stars only go to players who fought the round",
+        "Achievement pop-ups no longer cover your objective",
+        "More small bugs fixed all over the game"
+      ]
+    },
+    {
       "version": "0.3.4",
       "date": "2026-12-24",
       "notes": [
