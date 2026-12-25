@@ -2,6 +2,22 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.3.4",
+      "date": "2026-12-24",
+      "notes": [
+        "Smoother fights: no more little freeze when several opps drop at once",
+        "Switching past the knife to a gun no longer leaves the trigger dead for a moment",
+        "Guns, jumps, police cars and tornadoes work the same on slow and fast computers",
+        "Your car can't be driven off the edge of the map any more",
+        "No more getting stuck, falling off the map, or missions that can't be finished",
+        "Closing the game during voice chat no longer freezes it",
+        "Public games show up even if a computer's clock is wrong, and your made-up online name stays the same",
+        "The claw machine fills up all the way, and casino bets are settled fairly if you get up partway",
+        "Windows: handwritten notes and titles use the right lettering, and opening the game twice can't undo your progress",
+        "Dozens of smaller bugs fixed all over the game"
+      ]
+    },
+    {
       "version": "0.3.3",
       "date": "2026-12-23",
       "notes": [
