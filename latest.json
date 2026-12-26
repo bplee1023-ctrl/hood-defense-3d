@@ -2,6 +2,20 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.4.0",
+      "date": "2026-12-25",
+      "notes": [
+        "The whole world got remodeled: houses, shops, offices, barns, warehouses and everything on the street",
+        "New crates, ammo boxes, first-aid stations, cash bags, gas cans and the rest of the pickups",
+        "New trees, bushes, rocks, hay and farm animals",
+        "New vans, trucks, buses, trains, tanks, helicopters and boats, plus a new look for the car you drive",
+        "New carnival rides, stadium seats, slot machines, office furniture and apartments",
+        "Your very first crate is free",
+        "One Shot: the ledge you start behind is a bit lower, so it's easier to shoot over",
+        "Blackout: opps stay on the ground floor, even after you take the bag"
+      ]
+    },
+    {
       "version": "0.3.5",
       "date": "2026-12-24",
       "notes": [
