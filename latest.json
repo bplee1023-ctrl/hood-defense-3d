@@ -2,6 +2,14 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.4.1",
+      "date": "2026-12-25",
+      "notes": [
+        "Hands grip things properly now: the molotov, the steering wheel and the flashlight",
+        "The steering wheel turns when you steer, and your hand turns with it"
+      ]
+    },
+    {
       "version": "0.4.0",
       "date": "2026-12-25",
       "notes": [
