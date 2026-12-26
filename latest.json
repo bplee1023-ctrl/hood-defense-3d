@@ -2,6 +2,14 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.5.1",
+      "date": "2026-12-26",
+      "notes": [
+        "Rocket jumping off the ground never causes fall damage, however high you get. Jumping off a building still does",
+        "Letting go of a basketball in the hub no longer plays your gun's sound"
+      ]
+    },
+    {
       "version": "0.5.0",
       "date": "2026-12-26",
       "notes": [
