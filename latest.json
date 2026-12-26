@@ -2,6 +2,27 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.5.0",
+      "date": "2026-12-26",
+      "notes": [
+        "Rocket jumping: fire a rocket at the ground under you and it throws you into the air (it still hurts)",
+        "New shop upgrade, Blast Off: rocket jumps go up to 150% as high",
+        "Fall damage, but only from very long falls",
+        "Roofs, signs, chimneys and everything else up high is solid now, and the bouncy castle has a roof",
+        "Fixed hitboxes on trucks, trailers, planes, boats, dumpsters, bowling pins and the coaster",
+        "A red arc shows where you're being shot from",
+        "The scroll wheel switches weapons",
+        "Settings to toggle crouch and sprint instead of holding the key",
+        "Footsteps sound different on grass, wood, concrete and metal, with their own volume",
+        "Anyone who dies in fire ends up charred and smoking",
+        "Dropped medkits lie on the ground and glow",
+        "Kill feed in versus",
+        "New dog house and a proper basketball throw in the hub",
+        "The roulette ball rolls into its number instead of jumping there",
+        "The hub mirror never freezes"
+      ]
+    },
+    {
       "version": "0.4.2",
       "date": "2026-12-25",
       "notes": [
