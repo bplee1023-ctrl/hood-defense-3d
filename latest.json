@@ -2,6 +2,19 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.4.2",
+      "date": "2026-12-25",
+      "notes": [
+        "Fire is brand new: real 3D flames that light up everything around them, blue fire too",
+        "Fire wraps over whatever it lands on: slopes, stairs, roofs and cars",
+        "A molotov that breaks high on a wall burns the wall, not the ground under it",
+        "New explosions",
+        "Dropped ammo is now a pair of loaded magazines lying on the ground",
+        "Dogs' legs flop on their own when they go down",
+        "Smoother molotov throw"
+      ]
+    },
+    {
       "version": "0.4.1",
       "date": "2026-12-25",
       "notes": [
