@@ -2,6 +2,22 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.7.0",
+      "date": "2026-12-26",
+      "notes": [
+        "13 new people to talk to around the hub, each with their own voice",
+        "A new park and playground in the hub",
+        "Pick your own crosshair in settings, see-through or none at all",
+        "Cars have real interiors, with everyone inside sitting on seats",
+        "Opps on the street shoot at you while you're driving",
+        "Heads, hair and hats never poke through a car's roof",
+        "Your knife and pistol stay clear of the steering wheel",
+        "Stamp sounds when a level is passed or failed",
+        "The glow around ammo and medkits lands on sidewalks, steps and walls instead of going under them",
+        "Fixed the wall panel that stuck out above the courtyard door"
+      ]
+    },
+    {
       "version": "0.6.0",
       "date": "2026-12-26",
       "notes": [
