@@ -2,6 +2,15 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.6.0",
+      "date": "2026-12-26",
+      "notes": [
+        "The hub is a lot bigger: four new streets with more houses, yards and parked cars",
+        "Hold X to look over your gun or knife and show off the skin (you can change the key in settings)",
+        "You fall faster, and hard landings dip the camera and make a thud"
+      ]
+    },
+    {
       "version": "0.5.1",
       "date": "2026-12-26",
       "notes": [
