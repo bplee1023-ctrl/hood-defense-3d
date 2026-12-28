@@ -2,6 +2,17 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.8.0",
+      "date": "2026-12-27",
+      "notes": [
+        "Slam dunks: shoot from close enough and high enough and you dunk the ball instead",
+        "Real court lines on every basketball court",
+        "Rocket jumping off a building now hurts as much as jumping off it. Only the height the rocket gives you is free",
+        "Fixed the Seraph flying up into the air when you looked it over right after a reload",
+        "The fan in Drip City doesn't flicker anymore"
+      ]
+    },
+    {
       "version": "0.7.0",
       "date": "2026-12-26",
       "notes": [
