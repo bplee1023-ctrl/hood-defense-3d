@@ -2,6 +2,16 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.7.2",
+      "date": "2026-12-28",
+      "notes": [
+        "Guns, knives and anything else in your hands no longer go through walls",
+        "Achievements now pay star tokens as well as cash",
+        "New rocket launcher reload: your hand stays clear of the rim",
+        "Every house has its own address, and the main house has a better stair railing"
+      ]
+    },
+    {
       "version": "0.7.1",
       "date": "2026-12-27",
       "notes": [
