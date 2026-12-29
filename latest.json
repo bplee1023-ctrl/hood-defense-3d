@@ -2,6 +2,17 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.8.0",
+      "date": "2026-12-28",
+      "notes": [
+        "A highway you can drive on: a big figure eight around the whole hood, with ramps at both ends and a tunnel",
+        "The hub car goes 101 mph on the streets and 171 on the highway",
+        "The liquor store is completely rebuilt, inside and out",
+        "Hills, woods and yards all around the hood",
+        "The hub runs a lot smoother"
+      ]
+    },
+    {
       "version": "0.7.2",
       "date": "2026-12-28",
       "notes": [
