@@ -2,6 +2,19 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.8.1",
+      "date": "2026-12-30",
+      "notes": [
+        "You can go inside all five warehouses by the highway",
+        "Car shop at Tires & Parts: drive your car onto the lift and change its paint, stripes, rims, spoilers, underglow, plate and more, all free",
+        "The driving missions use your own customized car",
+        "New speedometer and car display when you're driving",
+        "Your arm no longer jumps when you look down in the car",
+        "Fences and railings stop your car, and stacks of tires are solid",
+        "The hub tour has a new stop at the car shop"
+      ]
+    },
+    {
       "version": "0.8.0",
       "date": "2026-12-28",
       "notes": [
