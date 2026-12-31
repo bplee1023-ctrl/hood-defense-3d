@@ -2,6 +2,18 @@
   "url": "https://blee27.itch.io/hooddefense3d",
   "versions": [
     {
+      "version": "0.8.2",
+      "date": "2026-12-30",
+      "notes": [
+        "The hub can be day or night: Settings > Display",
+        "A lot more car customization: headlights, tail lights, steering wheels, seats, doors, ride height, mirrors, exhausts and more",
+        "Better looking car mirrors",
+        "Flared side skirts no longer clip into the car",
+        "A police car's siren stops when you blow the car up",
+        "You can turn off automatic reload: Settings > Controls"
+      ]
+    },
+    {
       "version": "0.8.1",
       "date": "2026-12-30",
       "notes": [
